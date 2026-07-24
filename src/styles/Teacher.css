@@ -1,0 +1,41 @@
+.teacher {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.teacher h1 {
+  margin-bottom: 30px;
+}
+
+.teacher-card {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.teacher-card input,
+.teacher-card select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.teacher-card button {
+  width: 100%;
+  padding: 15px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.teacher-card button:hover {
+  background: #0b5ed7;
+}

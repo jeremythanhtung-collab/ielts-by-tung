@@ -1,0 +1,86 @@
+.dashboard {
+  min-height: 100vh;
+  background: #f4f7f2;
+  padding: 40px;
+  text-align: center;
+}
+
+.dashboard h1 {
+  color: #2e7d32;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.welcome {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.student-info {
+  background: white;
+  width: 320px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 15px;
+  border: 2px solid #fbc02d;
+}
+
+.card-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 30px 20px;
+  border: 2px solid #fbc02d;
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+  font-size: 40px;
+}
+
+.card h3 {
+  margin-top: 15px;
+  font-size: 22px;
+}
+
+.card p {
+  margin-top: 10px;
+  color: #666;
+  font-size: 15px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,.12);
+}
+
+.progress-box {
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  border: 2px solid #2e7d32;
+}
+
+.change-btn {
+  margin-top: 20px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.change-btn:hover {
+  background: #1b5e20;
+}
